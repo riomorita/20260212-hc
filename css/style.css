@@ -1,0 +1,272 @@
+@charset "UTF-8";
+
+/* ====================
+  基本設定
+==================== */
+
+/* すべての要素に適用 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ページ全体の基本設定 */
+body {
+  margin: 0;
+  color: #000;
+  background: #fff;
+}
+
+/* ====================
+  ヘッダー
+==================== */
+
+header {
+  height: 500px;
+  background: #cfcfcf;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* メイン見出し */
+h1 {
+  font-size: 500px;
+  color: #fff;
+  margin: 0;
+}
+
+/* ====================
+  メイン
+==================== */
+
+/* 各セクション共通 */
+section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  padding: 100px 0;
+}
+
+/* セクション見出し */
+h2 {
+  font-size: 30px;
+  margin: 0;
+  width: 100%;
+  text-align: center;
+}
+
+/* ====================
+  プロフィール
+==================== */
+
+/* プロフィール全体 */
+#profile {
+  width: 724px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+/* プロフィール画像 */
+#profile img {
+  width: 200px;
+  background: #cfcfcf;
+  border-radius: 50%;
+}
+
+/* テキストエリア */
+.profile-text {
+  width: 476px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* 名前 */
+.profile-name {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* 自己紹介文 */
+.profile-description {
+  font-size: 16px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ====================
+  スキル
+==================== */
+
+/* スキルセクション */
+#skill {
+  background: #fafafa;
+  padding: 80px 0;
+}
+
+/* スキルカード全体 */
+.skill-items {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  width: 910px;
+  margin: auto;
+}
+
+/* 各スキル */
+.skill-item {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+/* スキル画像 */
+.skill-image {
+  width: 200px;
+  height: 200px;
+  background: #cfcfcf;
+}
+
+/* スキル名 */
+.skill-name {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* 星 */
+.skill-rate {
+  font-size: 20px;
+  margin: 0;
+  /* 星の色を変える */
+  /* color: #ffc15d; */
+}
+/* 黒星の色だけ変える
+.skill-rate span {
+  color: #f39c12;
+}
+*/
+
+/* スキル説明文 */
+.skill-desc {
+  font-size: 16px;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* ====================
+  作品
+==================== */
+
+/* 作品一覧 */
+.work-items {
+  width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 80px 100px;
+}
+
+/* 各作品 */
+.work-item {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* サムネイル画像 */
+.work-thumb {
+  width: 300px;
+  height: 200x;
+  object-fit: cover;
+}
+
+/* 作品タイトル */
+#work h3 {
+  width: 100%;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* ----- リンクボタン ----- */
+
+/* リンクボタン群 */
+.work-links {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+
+/* 各リンクボタン */
+.work-links a {
+  width: 148px;
+  padding: 8px 30px;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  font-size: 14px;
+  transition: .3s;
+}
+
+/* Figmaのリンクの背景色 */
+.work-links a:nth-of-type(1):hover {
+  background: #A259FF; /* Figmaカラー */
+}
+/* GitHubのリンクの背景色 */
+.work-links a:nth-of-type(2):hover {
+  background: #666; /* GitHub風グレー */
+}
+/* Sampleのリンクの背景色 */
+.work-links a:nth-of-type(3):hover {
+  background: #2F88FF; /* 青 */
+}
+/* Customのリンクの背景色 */
+.work-links a:nth-of-type(4):hover {
+  background: #FF2F32; /* 赤 */
+}
+/* リンクが無い(#)場合の設定 */
+.work-links a[href="#"]:hover {
+  cursor: not-allowed; /* 禁止カーソル */
+  background: #000; /* 色を変えない */
+}
+.work-links a[href="#"]:active {
+  pointer-events: none; /* クリック無効化 */
+}
+
+/* リンク内アイコン */
+.work-links img {
+  width: 20px; /* サイズ */
+  height: 20px; /* サイズ */
+  object-fit: cover; /* 比率維持 */
+  margin-right: 8px; /* 文字との間隔 */
+}
+
+/* ====================
+  フッター
+==================== */
+
+footer {
+  background: #666;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* コピーライト表記 */
+.copyright {
+  font-size: 14px;
+  margin: 0;
+}
